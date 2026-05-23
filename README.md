@@ -75,3 +75,4 @@ npm run dev
 
 The backend calls `http://127.0.0.1:8000` by default. Set `AI_SERVICE_URL` for
 the backend when the Python service runs at another address.
+"# capstonedicoding-fix" 

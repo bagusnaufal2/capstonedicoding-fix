@@ -8,7 +8,10 @@ function Navbar() {
 
   return (
     <header className="navbar">
-      <h1 className="logo">ResuMy</h1>
+      <h1 className="logo">
+        <span className="logo-mark" aria-hidden="true">R</span>
+        <span>ResuMy</span>
+      </h1>
 
       <nav className="nav-menu">
         {isResultPage ? (

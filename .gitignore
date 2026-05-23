@@ -81,6 +81,13 @@ ai-service/wandb/
 *.npy
 *.npz
 
+# ResuMy model artifacts are intentionally versioned with Git LFS.
+!ai-service/models/
+!ai-service/models/*.keras
+!ai-service/models/*.pkl
+!ai-service/models/*.json
+!ai-service/models/.gitkeep
+
 # =========================
 # Uploads / generated files
 # =========================

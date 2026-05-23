@@ -34,14 +34,15 @@ function HeroSection() {
                 <span className="badge">
                     AI ATS Matcher
                 </span>
-                <h2>Beat the ATS.</h2>
-                <h3>Land the interview with a resume that actually matches.</h3>
+                <h2>ResuMy</h2>
+                <h3>Your resume glow-up before the recruiter sees it.</h3>
                 <p>
-                    Upload your CV, get an instant match score, uncover missing skills,
-                    and learn what to improve before sending your next application.
+                    Match your CV with the role, see the ATS score, and catch the
+                    skills your next application is still missing.
                 </p>
                 <div className="hero-actions">
                     <a className="primary-button" href="#upload-cv">Analyze your CV</a>
+                    <a className="secondary-link" href="#featured">See features</a>
                 </div>
             </div>
 

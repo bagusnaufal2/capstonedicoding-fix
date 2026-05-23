@@ -82,33 +82,32 @@ function UploadSection({ onAnalyze, isAnalyzing, analyzeError }) {
         </p>
       </div>
 
-      <label className="upload-box">
-        <input
-          type="file"
-          accept=".pdf,.docx"
-          onChange={handleFileChange}
-          hidden
-        />
-        <div className="upload-icon">
-          <FaCloudUploadAlt />
+      <div className="analysis-workspace">
+        <label className="upload-box">
+          <input
+            type="file"
+            accept=".pdf,.docx"
+            onChange={handleFileChange}
+            hidden
+          />
+          <div className="upload-icon">
+            <FaCloudUploadAlt />
+          </div>
+          <div className="upload-copy">
+            <strong>Upload your CV</strong>
+            <span>PDF or DOCX, up to 2 MB.</span>
+          </div>
+          {file && <span className="file-name">{file.name}</span>}
+        </label>
+        <div className="job-description-field">
+          <label htmlFor="job-description">Target job description</label>
+          <textarea
+            id="job-description"
+            value={jobDescription}
+            onChange={(event) => setJobDescription(event.target.value)}
+            placeholder="Paste responsibilities, requirements, and tools from the role."
+          />
         </div>
-        <p>
-          <strong>Click to Upload</strong>{" "}
-        </p>
-        <br />
-        Input your CV or select it from your computer.
-        <br />
-        PDF or DOCX up to 2 MB.
-        {file && <span className="file-name">{file.name}</span>}
-      </label>
-      <div className="job-description-field">
-        <label htmlFor="job-description">Job description</label>
-        <textarea
-          id="job-description"
-          value={jobDescription}
-          onChange={(event) => setJobDescription(event.target.value)}
-          placeholder="Paste the target job description"
-        />
       </div>
       {fileError && <p className="form-message error-message">{fileError}</p>}
       {analyzeError && (

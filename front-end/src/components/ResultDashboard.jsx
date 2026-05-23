@@ -17,6 +17,9 @@ function SkillTags({ skills = [], emptyLabel }) {
 }
 
 function DashboardResult({ result }) {
+    const foundSkillsCount = result.skillsHave?.length || 0;
+    const missingSkillsCount = result.skillsMissing?.length || 0;
+
     return (
         <section className="result-dashboard" id="result-dashboard">
             <div className="section-heading result-heading">
@@ -32,7 +35,15 @@ function DashboardResult({ result }) {
             </div>
 
             <div className="score-section">
-                <h3>ATS Match Score</h3>
+                <div className="score-copy">
+                    <span className="section-kicker">Role Match</span>
+                    <h3>ATS Match Score</h3>
+                    <p>Use this report to tighten the keywords your target role expects.</p>
+                    <div className="result-metrics">
+                        <span>{foundSkillsCount} CV skills found</span>
+                        <span>{missingSkillsCount} gaps to review</span>
+                    </div>
+                </div>
                 <div
                     className="score-circle"
                     style={{ "--score-value": `${result.score}%` }}
@@ -40,7 +51,6 @@ function DashboardResult({ result }) {
                 >
                     <span>{result.score}%</span>
                 </div>
-                <p>My Result</p>
             </div>
 
             <div className="result-grid">
